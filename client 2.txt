@@ -1,0 +1,4 @@
+Host: localhost
+Port: 0001
+ID 0 : Hai Yuda, apakabar?
+ID 1 : Hai juga Veta, kabar ku baik

@@ -1,0 +1,7 @@
+Host: localhost
+Port: 0001
+New connection at ID 0 ('127.0.0.1', 62471)
+New connection at ID 1 ('127.0.0.1', 62472)
+ID 0: ID 0 : Hai Yuda, apakabar?
+ID 0: ID 1 : Hai juga Veta, kabar ku b
+ID 0: aik
